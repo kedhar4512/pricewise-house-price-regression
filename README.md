@@ -1,6 +1,6 @@
 # PriceWise — House Price Regression (Python + ML)
 
-A resume-ready regression project showcasing:
+A regression project showcasing:
 - Data cleaning + feature preprocessing
 - ColumnTransformer + Pipeline
 - Model training (RandomForestRegressor baseline)
